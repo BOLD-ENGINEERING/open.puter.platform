@@ -79,3 +79,5 @@ volatile/
 
 # Local build override
 docker-compose.override.yml
+# OST agent tracking
+.ost/
